@@ -1,0 +1,41 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["hello", "hi", "hey", "good morning", "good evening"],
+      "responses": ["Hello! Welcome to LifeLink 🩸. How can I help you today?",
+                    "Hi there! I'm the LifeLink assistant. Ask me anything about blood donation!"]
+    },
+    {
+      "tag": "eligibility",
+      "patterns": ["can I donate", "am I eligible", "who can donate", "eligibility criteria",
+                   "donate blood requirements"],
+      "responses": ["To donate blood you must: be 18–65 years old, weigh at least 50 kg, have hemoglobin ≥12.5 g/dL, and not have donated in the last 90 days. Any health conditions? I can check further!"]
+    },
+    {
+      "tag": "blood_groups",
+      "patterns": ["blood groups", "blood types", "what blood group", "compatible blood"],
+      "responses": ["There are 8 blood types: A+, A-, B+, B-, AB+, AB-, O+, O-. O- is the universal donor. AB+ is the universal recipient. Would you like to know compatibility details?"]
+    },
+    {
+      "tag": "emergency",
+      "patterns": ["emergency", "urgent blood", "need blood now", "critical", "blood urgently"],
+      "responses": ["🚨 EMERGENCY MODE ACTIVATED. Please call our emergency line: 1800-LIFELINK or use the Emergency Request button on the homepage. I'm alerting nearby donors now!"]
+    },
+    {
+      "tag": "appointment",
+      "patterns": ["book appointment", "schedule donation", "when can I donate", "donate appointment"],
+      "responses": ["To book a donation appointment: log in → go to Donor Dashboard → click 'Book Appointment' → choose a hospital and time slot. Need help finding a nearby center?"]
+    },
+    {
+      "tag": "inventory",
+      "patterns": ["blood availability", "check blood stock", "is blood available", "blood inventory"],
+      "responses": ["You can check live blood availability on our 'Search Blood' page. Filter by blood group and city. Would you like me to search for a specific blood type?"]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": ["bye", "goodbye", "see you", "thanks bye", "thank you"],
+      "responses": ["Thank you for using LifeLink! Every donation saves lives. 💪🩸 Goodbye!"]
+    }
+  ]
+}
